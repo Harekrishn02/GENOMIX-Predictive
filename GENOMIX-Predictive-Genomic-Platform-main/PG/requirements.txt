@@ -1,0 +1,15 @@
+torch
+transformers
+biopython
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+httpx
+pytest
+google-generativeai
+python-dotenv
+openai
